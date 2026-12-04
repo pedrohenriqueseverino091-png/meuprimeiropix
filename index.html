@@ -426,7 +426,7 @@ input[type=range]{width:100%;accent-color:#3B82F6;height:28px}
 <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
 <script>
 (function(){
-var V=document.getElementById('vsl'),SRC='vsl.m3u8';
+var V=document.getElementById('vsl'),SRC='vsl2.m3u8';
 if(V.canPlayType('application/vnd.apple.mpegurl')){V.src=SRC}else if(window.Hls&&Hls.isSupported()){var h=new Hls();h.loadSource(SRC);h.attachMedia(V)}
 V.play&&V.play().catch(function(){});
 })();
