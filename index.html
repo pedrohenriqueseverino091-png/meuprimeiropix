@@ -7,7 +7,23 @@
 <meta name="description" content="Aprenda a fazer seu primeiro Pix vendendo serviços com inteligência artificial, mesmo começando do absoluto zero.">
 <meta property="og:title" content="Meu Primeiro Pix com IA">
 <meta property="og:image" content="vsl-capa.jpg">
-<!-- META PIXEL: cole aqui o código do seu Pixel -->
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1698009177898406');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1698009177898406&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
@@ -120,6 +136,12 @@ input[type=range]{width:100%;accent-color:#3B82F6;height:28px}
 @keyframes rise{to{opacity:1;transform:none;filter:blur(0)}}
 </style>
 
+<style>
+@media (max-width: 760px){#topo{justify-content:center}#topo>a.btn{display:none}#cronometro{width:100%;justify-content:center}}
+#cronometro.fim{border-color:#3B82F6;box-shadow:0 0 30px rgba(59,130,246,.45)}
+#cronometro.alerta #crono-tempo{color:#60A5FA;animation:crpulse 1s ease-in-out infinite}
+@keyframes crpulse{50%{opacity:.55}}
+</style>
 </head>
 <body>
 <div style="width: 100%; background: #070B14; color: #F8FAFC; font-family: Inter, system-ui, sans-serif; font-size: 18px; line-height: 1.6">
@@ -128,8 +150,12 @@ input[type=range]{width:100%;accent-color:#3B82F6;height:28px}
 <div style="background: linear-gradient(90deg, #1D4ED8, #3B82F6); color: #FFFFFF; text-align: center; padding: 9px 16px; font-size: 14px; font-weight: 600">Meu Primeiro Pix com IA: aprenda a construir sua renda extra com inteligência artificial por apenas R$ 37. <a href="#oferta" style="color: #FFFFFF; font-weight: 800; text-decoration: underline">Quero começar.</a></div>
 
 <!-- LOGO -->
-<header style="max-width: 1180px; margin: 0 auto; padding: 20px 24px; display: flex; justify-content: space-between; align-items: center; gap: 16px">
+<header id="topo" style="max-width: 1180px; margin: 0 auto; padding: 20px 24px; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap">
 <p style="margin: 0; font-family: Anton, Impact, sans-serif; font-size: 28px; line-height: 1; letter-spacing: 0.01em; text-transform: uppercase; color: #F8FAFC">Meu Primeiro Pix <span style="color: #3B82F6">com IA</span></p>
+<div id="cronometro" style="display: flex; align-items: center; gap: 12px; padding: 8px 16px; border: 1px solid #1E3A5F; border-radius: 12px; background: rgba(15,26,46,.85); box-shadow: 0 0 24px rgba(37,99,235,.18)">
+<span id="crono-label" style="font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #94A3B8; line-height: 1.25">Sua condição<br>especial expira em</span>
+<span id="crono-tempo" style="font-family: Anton, Impact, sans-serif; font-size: 34px; line-height: 1; color: #F8FAFC; font-variant-numeric: tabular-nums; letter-spacing: .02em">10:00</span>
+</div>
 <a class="btn" href="#oferta" style="padding: 12px 22px; background: linear-gradient(135deg, #1D4ED8, #3B82F6); color: #FFFFFF; font-weight: 700; font-size: 15px; text-decoration: none; border-radius: 10px; box-shadow: 0 6px 20px rgba(37,99,235,.3)">Quero começar agora</a>
 </header>
 
@@ -440,7 +466,23 @@ function up(){document.getElementById('v-cli').textContent=c.value;document.getE
 c.addEventListener('input',up);v.addEventListener('input',up);
 var vid=document.getElementById('vsl'),b=document.getElementById('vsl-som');
 b.addEventListener('click',function(){vid.muted=false;vid.loop=false;vid.currentTime=0;vid.controls=true;vid.play();b.remove();if(window.fbq)fbq('trackCustom','VSLPlay')});
-document.querySelectorAll('a[href^="https://prismagroupgestao.com/c/"]').forEach(function(a){a.addEventListener('click',function(){if(window.fbq)fbq('track','InitiateCheckout')});var q=location.search;if(q)a.href+= (a.href.indexOf('?')<0?q:'&'+q.slice(1))});
+document.querySelectorAll('a[href^="https://prismagroupgestao.com/c/"]').forEach(function(a){a.addEventListener('click',function(){if(window.fbq)fbq('track','InitiateCheckout',{value:37,currency:'BRL',content_name:'Meu Primeiro Pix com IA'})});var q=location.search;if(q)a.href+= (a.href.indexOf('?')<0?q:'&'+q.slice(1))});
+})();
+</script>
+<script>
+(function(){
+var KEY='mpp_crono_fim',fim;
+try{fim=+localStorage.getItem(KEY)}catch(e){}
+if(!fim||fim<Date.now()-864e5){fim=Date.now()+600000;try{localStorage.setItem(KEY,fim)}catch(e){}}
+var box=document.getElementById('cronometro'),lab=document.getElementById('crono-label'),tem=document.getElementById('crono-tempo');
+function tick(){var r=Math.max(0,fim-Date.now()),m=Math.floor(r/60000),s=Math.floor(r/1000)%60;
+ tem.textContent=(m<10?'0':'')+m+':'+(s<10?'0':'')+s;
+ if(r<=60000&&r>0)box.classList.add('alerta');
+ if(r<=0){clearInterval(iv);box.classList.remove('alerta');box.classList.add('fim');tem.style.display='none';
+  lab.style.cssText='font-size:14px;font-weight:700;color:#F8FAFC;line-height:1.35;text-transform:none;letter-spacing:0';
+  lab.innerHTML='Esse tempo chegou no final, mas o da sua <span style="color:#60A5FA">nova renda</span> está apenas começando!';}}
+var iv=setInterval(tick,1000);tick();
+setTimeout(function(){if(window.fbq)fbq('track','ViewContent',{content_name:'Meu Primeiro Pix com IA',value:37,currency:'BRL'})},15000);
 })();
 </script>
 </body>
