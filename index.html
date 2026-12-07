@@ -137,7 +137,22 @@ input[type=range]{width:100%;accent-color:#3B82F6;height:28px}
 </style>
 
 <style>
-@media (max-width: 760px){#topo{justify-content:center}#topo>a.btn{display:none}#cronometro{width:100%;justify-content:center}}
+@media (max-width: 760px){
+#barra{font-size:11.5px !important;padding:6px 10px !important;line-height:1.35}
+#topo{justify-content:center;padding:10px 16px !important;gap:8px !important}
+#topo>p{font-size:22px !important}
+#topo>a.btn{display:none}
+#cronometro{width:100%;justify-content:center;padding:6px 12px !important;gap:10px !important}
+#crono-label{font-size:10.5px !important}#crono-tempo{font-size:26px !important}
+section:has(h1){padding-top:14px !important}
+div:has(> h1){display:flex;flex-direction:column}
+div:has(> h1)>h1{font-size:29px !important;line-height:1.04 !important;order:1}
+div:has(> h1)>div{order:2;margin-top:16px !important}
+div:has(> h1)>a{order:3;margin-top:18px !important}
+div:has(> h1)>p{order:4;margin-top:16px !important}
+div:has(> h1)>p:last-child{order:5}
+#vsl-som>span{padding:10px 16px !important;font-size:14px !important;gap:4px !important}#vsl-som>span>span:first-child{font-size:24px !important}#vsl-som>span>span:last-child{font-size:12px !important}
+}
 #cronometro.fim{border-color:#3B82F6;box-shadow:0 0 30px rgba(59,130,246,.45)}
 #cronometro.alerta #crono-tempo{color:#60A5FA;animation:crpulse 1s ease-in-out infinite}
 @keyframes crpulse{50%{opacity:.55}}
@@ -147,7 +162,7 @@ input[type=range]{width:100%;accent-color:#3B82F6;height:28px}
 <div style="width: 100%; background: #070B14; color: #F8FAFC; font-family: Inter, system-ui, sans-serif; font-size: 18px; line-height: 1.6">
 
 <!-- BARRA SUPERIOR -->
-<div style="background: linear-gradient(90deg, #1D4ED8, #3B82F6); color: #FFFFFF; text-align: center; padding: 9px 16px; font-size: 14px; font-weight: 600">Meu Primeiro Pix com IA: aprenda a construir sua renda extra com inteligência artificial por apenas R$ 37. <a href="#oferta" style="color: #FFFFFF; font-weight: 800; text-decoration: underline">Quero começar.</a></div>
+<div id="barra" style="background: linear-gradient(90deg, #1D4ED8, #3B82F6); color: #FFFFFF; text-align: center; padding: 9px 16px; font-size: 14px; font-weight: 600">Meu Primeiro Pix com IA: aprenda a construir sua renda extra com inteligência artificial por apenas R$ 37. <a href="#oferta" style="color: #FFFFFF; font-weight: 800; text-decoration: underline">Quero começar.</a></div>
 
 <!-- LOGO -->
 <header id="topo" style="max-width: 1180px; margin: 0 auto; padding: 20px 24px; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap">
